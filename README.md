@@ -17,11 +17,6 @@ REPO
    └─ LeanWin.exe              Portable build (155 KB)
 ```
 
-## Where it's hosted
-
-```text
-http://192.168.1.107
-```
 
 
 
